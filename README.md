@@ -1,0 +1,2 @@
+# peraturanec
+peraturan lomba
